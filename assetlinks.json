@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.codedv.generateur_bulletins.twa",
+        "sha256_cert_fingerprints": ["4D:BE:0C:CE:B5:D2:8B:FD:C6:6A:45:D1:97:DE:5F:CB:AD:00:1F:45:88:05:42:B4:8F:0A:FF:37:D4:4A:48:A4"]
+      }
+    }]
